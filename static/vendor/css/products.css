@@ -1,0 +1,18 @@
+body {
+    background: url("../img/scratched-metal-dark-carbon-fiber-background.jpg") no-repeat center top fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    background-size: cover;
+    -o-background-size: cover;
+    padding-top: 56px;
+    /*background: rgb(29, 37, 150);*/
+}
+
+.container {
+    background: transparent;
+}
+
+.subtitlet {
+    color: brown;
+    font-size: 45px;
+}

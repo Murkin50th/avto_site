@@ -1,0 +1,38 @@
+[
+    {
+        "model": "products.products",
+        "pk": 1,
+        "fields": {
+            "name": "Черное худи",
+            "description": "",
+            "price": "400.00",
+            "quantity": 10,
+            "image": "products_images/Adidas-hoodie_iIDheL7.png",
+            "category": 2
+        }
+    },
+    {
+        "model": "products.products",
+        "pk": 2,
+        "fields": {
+            "name": "Коричневая кофта",
+            "description": "",
+            "price": "444.00",
+            "quantity": 3,
+            "image": "products_images/Brown-sports-oversized-top-ASOS-DESIGN_BsGAIqX_pIaIDOj.png",
+            "category": 2
+        }
+    },
+    {
+        "model": "products.products",
+        "pk": 3,
+        "fields": {
+            "name": "Синяя куртка",
+            "description": "",
+            "price": "900.00",
+            "quantity": 7,
+            "image": "products_images/Blue-jacket-The-North-Face_4mNZPps.png",
+            "category": 2
+        }
+    }
+]

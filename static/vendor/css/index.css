@@ -1,0 +1,32 @@
+body {
+    background: url("../img/28804.jpg") no-repeat center top fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    background-size: cover;
+    -o-background-size: cover;
+    background-position: center top;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+#start-purchase-btn {
+    background-color: #23364e;
+    border-color: #23364e;
+    color: white;
+}
+
+#start-purchase-link {
+    text-decoration: none;
+    color: white;
+}
+
+.subtitle {
+    color: rgb(55, 95, 216);
+    font-size: 24px;
+}
+
+.subtitlet {
+    color: brown;
+    font-size: 45px;
+}
